@@ -169,4 +169,5 @@
 * [别再嫌自己矮！最新研究：女性身高矮寿命更长，是一种生存智慧；高个子男性27种癌症风险升高；男性174cm、女性158cm全因死亡风险最低](https://mp.weixin.qq.com/s/B4AdLCiBtLAtFYYGaLS9dw)
 * [别再把花生当减肥刺客！多项研究：每天吃一小把花生，不仅能重塑血液脂质谱，降低 2 型糖尿病发病风险，还能改善记忆脑区的胰岛素敏感性](https://mp.weixin.qq.com/s/fQ8L_dzvmlEUTBm1BvkV1w)
 * [试管婴儿更容易得肿瘤？100多万孩子数据最新出炉！](https://mp.weixin.qq.com/s/mRlt5OO7taAybuwcIuSbSA)
+* [女性绝经时间，竟然决定了多种疾病风险！两项研究：绝经并非“慢慢老去”，而是断崖式下降，DNA 修复相关基因调控绝经年龄](https://mp.weixin.qq.com/s/oQ-HWsx4l5ZyeBbrZj6HVA)
 
