@@ -173,4 +173,5 @@
 * [出轨只有0次和无数次？科学家追踪了484人，发现结果没那么简单](https://mp.weixin.qq.com/s/xs1FNPl0smyuKLoSotLLUQ)
 * [中国学者发现经济相对落后的地方，女生照片P得越狠；经济越发达的地方女生发照片越喜欢“原图直出"](https://mp.weixin.qq.com/s/ZwFQJaK94jyH8nauf5chvg)
 * [研究揭示，普通家庭出身，从事学术之路更难](https://mp.weixin.qq.com/s/GoRuv6VgNkSl9WActFqNEQ)
+* [非必要不CT，又添新证！JAMA最新：CT做得越频繁，这种癌症风险越高；累积辐射量达单次头部CT水平，风险飙升2.3倍](https://mp.weixin.qq.com/s/qi1xGLKcjJpY8aT8Bmgg-Q)
 
