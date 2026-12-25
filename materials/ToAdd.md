@@ -176,3 +176,4 @@
 * [非必要不CT，又添新证！JAMA最新：CT做得越频繁，这种癌症风险越高；累积辐射量达单次头部CT水平，风险飙升2.3倍](https://mp.weixin.qq.com/s/qi1xGLKcjJpY8aT8Bmgg-Q)
 * [「最佳睡眠时长」又迎更新！最新研究：睡眠达7.7小时，全因死亡风险大幅降33%；且这一人群长期睡≥9小时，多项健康崩盘](https://mp.weixin.qq.com/s/Jk5YFzMcgeZ3uqe3LxmNrw)
 * [你的寿命到底由什么决定？最新研究颠覆认知](https://mp.weixin.qq.com/s/-0zuae2CqQCYF3DHhk_KYQ)
+* [顿顿吃辣老得快？三项重磅研究：每周吃辣超过4天与表观遗传衰老加速、结直肠息肉风险升高及抑郁评分更高相关](https://mp.weixin.qq.com/s/h_ziRc4HR76NVNZL_8A6Yw)
